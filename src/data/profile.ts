@@ -137,7 +137,8 @@ export const crossLinks: CrossLink[] = [
 	{ author: 'yonu', url: 'https://yonu.work', image: 'https://yonu.work/favicon.png' },
 	{ author: 'Sata', url: 'https://about.satacloud.net', image: 'https://about.satacloud.net/icon.webp' },
 	{ author: 'Shiba', url: 'https://shibadogcap.com' },
-	{ author: 'iMac G3', url: 'https://imacg3.xblog.jp' }
+	{ author: 'iMac G3', url: 'https://imacg3.xblog.jp', image: 'https://imacg3-xblog-jp.up.seesaa.net/image/seesaa_profile_icon-788fb-thumbnail2.jpg' },
+	{ author: 'やーはり', url: 'https://ya-hari.skyia.jp' }
 ];
 
 // The way back to otoneko.cat, which links here from its bottle mail (otnc-portfolio-v3: src/data/profile.ts `altPersona`).
