@@ -31,7 +31,7 @@ export const tagGroups: TagGroup[] = [
 		items: ["公立はこだて未来大学 '25 (B1)", '株式会社函館ラボラトリ (バイト)', 'Oto Home', 'もふもふぽっぷ'],
 	},
 	{ heading: 'サークル', items: ["Mariners' conference", 'Sound Create', '温泉同好会'] },
-	{ heading: '実績', items: ['P2HACKS 2025 Pre-PBL部門 最優秀賞', 'P2HACKS 2025 Pre-PBL部門 Fenrir賞'] },
+	{ heading: '実績', items: ['P2HACKS 2026 Pre-PBL部門 サイバーエージェント賞', 'P2HACKS 2025 Pre-PBL部門 最優秀賞', 'P2HACKS 2025 Pre-PBL部門 Fenrir賞'] },
 ];
 
 export interface LinkItem {
@@ -83,6 +83,11 @@ export const careerCategoryLabels: Record<CareerCategory, string> = {
 
 // Newest first.
 export const career: CareerItem[] = [
+	{
+		date: '2026/12',
+		category: 'project',
+		lines: ['P2HACKS 2026', 'Pre-PBL部門 サイバーエージェント賞 受賞']
+	},
 	{
 		date: '2026/10',
 		category: 'project',
